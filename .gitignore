@@ -1,0 +1,8 @@
+*.o
+norelay
+tests/test_crypto
+downloads/
+*.key
+*.db
+*.db-wal
+*.db-shm
